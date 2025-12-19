@@ -1,0 +1,24 @@
+world:
+  world_path: /home/srobots/hunav_ws/src/multi_robot/multi_robot_gazebo/worlds/house.world
+  map_path: /home/srobots/hunav_ws/src/multi_robot/multi_robot_navigation/maps/map_house.yaml
+
+robots:
+  - name: tb1
+    urdf_path: /home/srobots/hunav_ws/src/turtlebot3_simulations/turtlebot3_gazebo/urdf/turtlebot3_waffle_pi.urdf
+    sdf_path: /home/srobots/hunav_ws/src/turtlebot3_simulations/turtlebot3_gazebo/models/turtlebot3_waffle_pi/model.sdf
+    nav_param_path: /home/srobots/hunav_ws/src/multi_robot/multi_robot_navigation/params/nav2_params.yaml
+    x_pose: 6.0
+    y_pose: -1.0
+    z_pose: 0.01
+    yaw: 1.57
+    rviz_view: true
+
+  - name: tb2
+    urdf_path: /home/srobots/hunav_ws/src/turtlebot3_simulations/turtlebot3_gazebo/urdf/turtlebot3_waffle.urdf
+    sdf_path: /home/srobots/hunav_ws/src/turtlebot3_simulations/turtlebot3_gazebo/models/turtlebot3_waffle/model.sdf
+    nav_param_path: /home/srobots/hunav_ws/src/multi_robot/multi_robot_navigation/params/nav2_params.yaml
+    x_pose: -1.5
+    y_pose: 0.5
+    z_pose: 0.01
+    yaw: 0.0
+    rviz_view: false
